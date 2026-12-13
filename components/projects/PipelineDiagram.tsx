@@ -1,4 +1,4 @@
-import type { FlowNode } from "@/content/site";
+import type { FlowNode } from "@/content";
 
 // Boxes joined by animated dashed connectors. Horizontal from lg up, vertical below.
 export function PipelineDiagram({ nodes, note }: { nodes: FlowNode[]; note?: string }) {

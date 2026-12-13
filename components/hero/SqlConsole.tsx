@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { sqlImpact } from "@/content/site";
+import { sqlImpact } from "@/content";
 
 // Types the query, then reveals result rows one by one. Space for every line is reserved up front, so nothing shifts.
 export function SqlConsole() {

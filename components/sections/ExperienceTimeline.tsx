@@ -1,4 +1,4 @@
-import { experience, site, type Role } from "@/content/site";
+import { experience, site, type Role } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";

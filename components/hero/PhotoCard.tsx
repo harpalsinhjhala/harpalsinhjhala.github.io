@@ -1,5 +1,5 @@
 import { preload } from "react-dom";
-import { profile } from "@/content/site";
+import { profile } from "@/content";
 import { Picture } from "@/components/ui/Picture";
 
 export function PhotoCard() {

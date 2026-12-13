@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Project } from "@/content/site";
+import type { Project } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { Magnetic } from "@/components/ui/Magnetic";
 import { Picture } from "@/components/ui/Picture";

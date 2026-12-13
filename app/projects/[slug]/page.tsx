@@ -6,7 +6,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { LiveEmbed } from "@/components/projects/LiveEmbed";
 import { PipelineDiagram } from "@/components/projects/PipelineDiagram";
 import { Icon } from "@/components/ui/Icon";
-import { projects } from "@/content/site";
+import { projects } from "@/content";
 
 export const dynamicParams = false;
 

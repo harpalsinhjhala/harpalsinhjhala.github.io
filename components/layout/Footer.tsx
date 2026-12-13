@@ -1,4 +1,4 @@
-import { site } from "@/content/site";
+import { site } from "@/content";
 
 export function Footer() {
   const year = site.lastUpdated.slice(0, 4);

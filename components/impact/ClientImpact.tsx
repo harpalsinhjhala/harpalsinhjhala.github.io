@@ -1,4 +1,4 @@
-import { clientImpact, type ClientImpact as Client } from "@/content/site";
+import { clientImpact, type ClientImpact as Client } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
