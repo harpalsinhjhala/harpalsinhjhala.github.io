@@ -225,6 +225,46 @@ body {
   }
 }
 
+/* Fabric architecture: medallion layer colours, readable in both themes. */
+.tone-bronze {
+  border-color: rgb(176 113 58 / 0.55);
+  background: rgb(176 113 58 / 0.12);
+  color: #d4955c;
+}
+.tone-silver {
+  border-color: rgb(148 163 184 / 0.55);
+  background: rgb(148 163 184 / 0.12);
+  color: #c2ccd8;
+}
+.tone-gold {
+  border-color: rgb(242 200 17 / 0.6);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+[data-theme="light"] .tone-bronze {
+  color: #8a4f1c;
+}
+[data-theme="light"] .tone-silver {
+  color: #475467;
+}
+
+/* Fabric architecture: a highlight travels through the stages, like data moving through. */
+@media (prefers-reduced-motion: no-preference) {
+  .arch-stage {
+    animation: arch-pulse 3s ease-in-out infinite;
+  }
+}
+@keyframes arch-pulse {
+  0%,
+  30%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  12% {
+    box-shadow: 0 0 0 1px var(--accent), 0 0 24px -6px var(--accent);
+  }
+}
+
 /* Card drift set by components/ui/Magnetic.tsx */
 .magnetic {
   transform: translate3d(var(--tx, 0px), var(--ty, 0px), 0);

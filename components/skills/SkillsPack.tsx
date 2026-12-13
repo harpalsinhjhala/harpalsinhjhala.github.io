@@ -73,7 +73,7 @@ export function SkillsPack() {
   const total = groups.reduce((n, g) => n + g.items.length, 0);
   return (
     <section id="skills" aria-labelledby="skills-title" className="mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-20">
-      <SectionLabel index="01" label="Skills" title="The stack, packed." id="skills-title" />
+      <SectionLabel index="02" label="Skills" title="The stack, packed. Data engineering at the core." id="skills-title" />
 
       <p className="-mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[11px] uppercase tracking-[0.14em] text-faint md:-mt-6">
         <span>

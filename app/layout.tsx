@@ -46,7 +46,7 @@ const personLd = {
   address: { "@type": "PostalAddress", addressLocality: "Ahmedabad", addressCountry: "IN" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Gujarat Technological University" },
   worksFor: { "@type": "Organization", name: "WhiteBlue Cloud Services" },
-  knowsAbout: ["Power BI", "Tableau", "DAX", "SQL", "Data Engineering", "ETL", "Microsoft Fabric", "Data Warehousing", "Analytics Engineering", "Insurance Analytics"],
+  knowsAbout: ["Data Engineering", "Microsoft Fabric", "OneLake", "Lakehouse", "Azure Data Factory", "Azure Data Lake", "ETL/ELT Pipelines", "Data Warehousing", "Star Schema Modelling", "SQL", "Python", "Power BI", "DAX", "Analytics Engineering"],
   sameAs: [profile.linkedin, profile.github],
 };
 

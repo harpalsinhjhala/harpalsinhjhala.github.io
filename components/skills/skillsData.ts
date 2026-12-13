@@ -13,7 +13,9 @@ export const maxCount = Math.max(...groups.map((g) => g.items.length));
 
 // Shorter names for the bubbles only; the full name stays in the tooltip and the screen-reader list.
 export const short: Record<string, string> = {
-  "AI assisted analytics engineering": "AI-assisted analytics",
+  "AI assisted data engineering": "AI-assisted engineering",
+  "SQL Analytics Endpoint": "SQL endpoint",
+  "Microsoft Entra ID": "Entra ID",
   "Financial and MIS Reporting": "Financial & MIS reporting",
   "Star Schema Modelling": "Star schema",
   "ETL/ELT Pipelines": "ETL / ELT",
