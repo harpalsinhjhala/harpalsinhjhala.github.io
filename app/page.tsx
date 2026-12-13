@@ -7,7 +7,7 @@ import { AiWorkflow } from "@/components/sections/AiWorkflow";
 import { Contact } from "@/components/sections/Contact";
 import { ExperienceTimeline } from "@/components/sections/ExperienceTimeline";
 import { Recognition } from "@/components/sections/Recognition";
-import { SkillsPack } from "@/components/sections/SkillsPack";
+import { SkillsPack } from "@/components/skills/SkillsPack";
 
 export default function Home() {
   return (

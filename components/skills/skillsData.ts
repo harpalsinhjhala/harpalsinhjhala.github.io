@@ -1,4 +1,4 @@
-import { domains, skills } from "@/content/site";
+import { domains, skills } from "@/content";
 
 // Data and label fitting shared by the skills grid (SkillsPack) and the desktop layout (SkillsOrbit).
 

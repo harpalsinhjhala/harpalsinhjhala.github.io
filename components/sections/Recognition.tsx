@@ -1,4 +1,4 @@
-import { awards } from "@/content/site";
+import { awards } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";

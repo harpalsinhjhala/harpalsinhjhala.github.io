@@ -1,4 +1,4 @@
-import { profile, site } from "@/content/site";
+import { profile, site } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { PhotoCard } from "./PhotoCard";
 import { SqlConsole } from "./SqlConsole";

@@ -1,4 +1,4 @@
-import { profile, site } from "@/content/site";
+import { profile, site } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { Picture } from "@/components/ui/Picture";
 import { Reveal } from "@/components/ui/Reveal";

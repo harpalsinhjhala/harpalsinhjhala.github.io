@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { aiProof, aiWorkflow } from "@/content/site";
+import { aiProof, aiWorkflow } from "@/content";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";

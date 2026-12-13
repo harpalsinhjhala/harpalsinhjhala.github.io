@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { nav, profile, site } from "@/content/site";
+import { nav, profile, site } from "@/content";
 import { Icon } from "@/components/ui/Icon";
 import { ThemeToggle } from "./ThemeToggle";
 

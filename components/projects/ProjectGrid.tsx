@@ -1,4 +1,4 @@
-import { projects } from "@/content/site";
+import { projects } from "@/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { ProjectCard } from "./ProjectCard";
