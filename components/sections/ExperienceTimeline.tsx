@@ -28,7 +28,7 @@ export function ExperienceTimeline() {
 
   return (
     <section id="experience" aria-labelledby="experience-title" className="mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-20">
-      <SectionLabel index="04" label="Experience" title="Four years across insurance, mortgage servicing, brokerage, energy and edtech." id="experience-title" />
+      <SectionLabel index="05" label="Experience" title="Four years of pipelines, warehouses and models across insurance, mortgage, brokerage, energy and edtech." id="experience-title" />
 
       {/* Overview: the career path as equal steps, oldest to newest. */}
       <div aria-hidden className="mb-8 hidden md:block">

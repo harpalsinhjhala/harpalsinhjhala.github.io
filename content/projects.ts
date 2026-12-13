@@ -29,11 +29,11 @@ export const projects: Project[] = [
   {
     slug: "ai-sales-analytics",
     title: "AI Sales Analytics",
-    domain: "Sales · Microsoft Fabric",
+    domain: "Data Engineering · Microsoft Fabric",
     featured: true,
-    stack: ["Microsoft Fabric", "OneLake", "T-SQL", "Python", "D3.js", "Claude Code"],
+    stack: ["Microsoft Fabric", "OneLake Lakehouse", "SQL endpoint", "Entra ID", "T-SQL", "Python", "D3.js", "Claude Code"],
     outcome:
-      "Fabric lakehouse to an interactive D3 dashboard. Analysis, design and code produced by Claude Code agents that I directed and reviewed.",
+      "End-to-end on Microsoft Fabric: a OneLake lakehouse read over the SQL analytics endpoint with Entra ID auth, a Python extract pipeline, and an interactive D3 dashboard. Built by Claude Code agents I directed and reviewed.",
     embed: { kind: "web", url: "https://harpalsinhjhala.github.io/ai-sales-analytics/", title: "AI Sales Analytics live dashboard" },
     repo: "https://github.com/harpalsinhjhala/ai-sales-analytics",
     preview: "/projects/ai-sales",
@@ -117,8 +117,8 @@ export const projects: Project[] = [
   {
     slug: "car-theft-analytics",
     title: "Car Theft Analytics + AI",
-    domain: "Public Safety · AI-built report",
-    stack: ["Power BI", "DAX", "Power Query", "Claude Code"],
+    domain: "Public Safety · Star schema on Fabric",
+    stack: ["Power BI", "Microsoft Fabric", "DAX", "Power Query", "Claude Code"],
     outcome:
       "New Zealand vehicle theft analysis on 4,553 records. I designed the star schema and 28 DAX measures. Claude Code built the 5-page report and theme under my direction.",
     embed: {
@@ -156,7 +156,7 @@ export const projects: Project[] = [
         "Auckland has 36% of thefts, but Gisborne has the highest rate at 338 per 100K.",
         "Only 4.2% of stolen vehicles are luxury makes. Toyota, stationwagons and silver cars lead.",
       ],
-      tools: ["Power BI Desktop", "PBIP / TMDL", "Power Query (M)", "DAX", "Claude Code"],
+      tools: ["Power BI Desktop", "PBIP / TMDL", "Power Query (M)", "DAX", "Microsoft Fabric (published)", "Claude Code"],
     },
   },
   {

@@ -21,7 +21,7 @@ export function PhotoCard() {
           <span className="pulse-dot size-1.5 rounded-full bg-pos" aria-hidden />
           <span className="text-muted">online</span>
         </span>
-        <span>analyst_01</span>
+        <span>data_engineer_01</span>
       </div>
       <div className="relative overflow-hidden rounded-[10px]">
         <Picture

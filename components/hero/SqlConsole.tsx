@@ -44,7 +44,7 @@ export function SqlConsole() {
           <span className="size-2.5 rounded-full bg-line-strong" />
           <span className="size-2.5 rounded-full bg-line-strong" />
         </div>
-        <span className="text-[10px] uppercase tracking-[0.16em] text-faint">query.sql · impact_db</span>
+        <span className="text-[10px] uppercase tracking-[0.16em] text-faint">query.sql · onelake</span>
       </div>
 
       {/* Screen readers get the finished result as a real table. */}
@@ -54,7 +54,7 @@ export function SqlConsole() {
         <thead>
           <tr>
             <th scope="col">client</th>
-            <th scope="col">delivered</th>
+            <th scope="col">built</th>
             <th scope="col">impact</th>
           </tr>
         </thead>
@@ -62,7 +62,7 @@ export function SqlConsole() {
           {rows.map((r) => (
             <tr key={r.client}>
               <td>{r.client}</td>
-              <td>{r.delivered}</td>
+              <td>{r.built}</td>
               <td>{r.impact}</td>
             </tr>
           ))}
@@ -86,7 +86,7 @@ export function SqlConsole() {
         <div className="mt-4 overflow-hidden rounded-md border border-line">
           <div className="grid grid-cols-[1fr_auto] gap-4 border-b border-line bg-panel-2 px-3 py-1.5 text-[10px] uppercase tracking-[0.14em] text-faint sm:grid-cols-[minmax(0,10.5rem)_1fr_auto]">
             <span>client</span>
-            <span className="hidden sm:block">delivered</span>
+            <span className="hidden sm:block">built</span>
             <span className="text-right">impact</span>
           </div>
           {rows.map((r, i) => (
@@ -97,7 +97,7 @@ export function SqlConsole() {
             >
               <span className="font-medium text-fg">{r.client}</span>
               <span className="col-span-2 row-start-2 font-sans text-[12.5px] leading-snug text-muted sm:col-span-1 sm:row-start-auto">
-                {r.delivered}
+                {r.built}
               </span>
               <span className="tnum col-start-2 row-start-1 whitespace-nowrap text-right font-medium text-pos sm:col-start-auto sm:row-start-auto">
                 {r.impact}

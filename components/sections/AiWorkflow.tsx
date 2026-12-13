@@ -27,7 +27,7 @@ function Connector() {
 export function AiWorkflow() {
   return (
     <section aria-labelledby="ai-title" className="mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-20">
-      <SectionLabel index="05" label="How I work with AI" title="AI drafts. I decide and verify." id="ai-title" />
+      <SectionLabel index="06" label="How I work with AI" title="AI drafts. I decide and verify." id="ai-title" />
 
       <ol className="flex flex-col lg:flex-row lg:items-stretch">
         {aiWorkflow.map((s, i) => {

@@ -2,6 +2,7 @@
 // Components import everything from "@/content".
 export * from "./site";
 export * from "./profile";
+export * from "./platform";
 export * from "./skills";
 export * from "./projects";
 export * from "./impact";

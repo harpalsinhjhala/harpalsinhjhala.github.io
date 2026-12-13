@@ -55,6 +55,26 @@ const paths: Record<string, React.ReactNode> = {
       <path d="m8.5 12 2.5 2.5 4.5-4.5" />
     </>
   ),
+  workflow: (
+    <>
+      <rect x="3" y="4" width="6" height="5" rx="1.2" />
+      <rect x="15" y="4" width="6" height="5" rx="1.2" />
+      <rect x="9" y="15" width="6" height="5" rx="1.2" />
+      <path d="M9 6.5h6M18 9v2.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 0 6 14.5V15M12 13v2" />
+    </>
+  ),
+  database: (
+    <>
+      <ellipse cx="12" cy="5.5" rx="7.5" ry="2.5" />
+      <path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5" />
+    </>
+  ),
+  layers: (
+    <>
+      <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" />
+      <path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5" />
+    </>
+  ),
   award: (
     <>
       <circle cx="12" cy="9" r="5.5" />

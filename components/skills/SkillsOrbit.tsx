@@ -12,10 +12,10 @@ const GAP = 34; // space between the core and each satellite, enough for the cur
 const CORE = "data_engineering";
 // Clockwise from the top.
 const RING: { id: string; angle: number }[] = [
-  { id: "bi_visualisation", angle: -90 },
+  { id: "fabric_azure", angle: -90 },
   { id: "ai_automation", angle: -18 },
   { id: "dim_domain", angle: 54 },
-  { id: "cloud", angle: 126 },
+  { id: "semantic_bi", angle: 126 },
   { id: "business", angle: 198 },
 ];
 

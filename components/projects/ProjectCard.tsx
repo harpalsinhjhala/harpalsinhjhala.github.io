@@ -34,7 +34,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
           />
           <span className="absolute left-3 top-3 rounded-md border border-line bg-bg/80 px-2 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-muted backdrop-blur">
             p_{String(index + 1).padStart(2, "0")}
-            {featured ? <span className="ml-2 text-accent-ink">featured · ai</span> : null}
+            {featured ? <span className="ml-2 text-accent-ink">featured · fabric</span> : null}
           </span>
         </div>
 

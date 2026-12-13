@@ -9,6 +9,7 @@ All text lives in [`content/`](content/), one file per page section. Edit text t
 | To change… | Edit |
 |---|---|
 | Name, headline, photo, email, LinkedIn, hero SQL console | [`content/profile.ts`](content/profile.ts) |
+| "Fabric data engineering" section (architecture diagram, capabilities and proof) | [`content/platform.ts`](content/platform.ts) |
 | Skills section | [`content/skills.ts`](content/skills.ts) |
 | Projects and their case study pages (order = order on site) | [`content/projects.ts`](content/projects.ts) |
 | Impact section (results by client) | [`content/impact.ts`](content/impact.ts) |
@@ -26,6 +27,7 @@ app/              Pages: page.tsx (home), projects/[slug]/ (case studies), layou
 components/       One folder per home-page section, in page order:
   layout/           Navbar, Footer, theme toggle
   hero/             Top of page: photo card, SQL console
+  platform/         Fabric data engineering: architecture diagram, capability cards
   skills/           Skills bubble chart
   projects/         Project cards, live Power BI embed, pipeline diagram
   impact/           Client impact cards, counters

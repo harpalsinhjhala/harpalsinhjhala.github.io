@@ -22,11 +22,11 @@ export function Hero() {
           </h1>
           <p className="mt-4 font-mono text-[12px] uppercase tracking-[0.14em] text-accent-ink sm:text-sm">{profile.title}</p>
           <p className="mt-6 max-w-2xl font-display text-[1.75rem] font-medium leading-[1.12] tracking-[-0.02em] text-fg sm:text-[2.35rem]">
-            {profile.lead} <span className="whitespace-nowrap text-accent-ink">{profile.leadAccent}</span>
+            {profile.lead} <span className="block text-balance text-accent-ink">{profile.leadAccent}</span>
           </p>
 
           {/* The stack as a pipeline; each stage lights up in turn (.pipe-stage in globals.css). */}
-          <ol className="mt-5 flex flex-wrap items-center gap-x-1.5 gap-y-2 font-mono text-[12px] sm:text-[13px]" aria-label="How I work: from SQL to C-suite decisions">
+          <ol className="mt-5 flex flex-wrap items-center gap-x-1.5 gap-y-2 font-mono text-[12px] sm:text-[13px]" aria-label="How I work: from source systems through bronze, silver and gold layers to C-suite decisions">
             {profile.pipeline.map((stage, i) => {
               const last = i === profile.pipeline.length - 1;
               return (

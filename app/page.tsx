@@ -1,6 +1,7 @@
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/hero/Hero";
+import { FabricPlatform } from "@/components/platform/FabricPlatform";
 import { ClientImpactSection } from "@/components/impact/ClientImpact";
 import { ProjectGrid } from "@/components/projects/ProjectGrid";
 import { AiWorkflow } from "@/components/sections/AiWorkflow";
@@ -15,6 +16,7 @@ export default function Home() {
       <Navbar />
       <main id="main">
         <Hero />
+        <FabricPlatform />
         <SkillsPack />
         <ProjectGrid />
         <ClientImpactSection />

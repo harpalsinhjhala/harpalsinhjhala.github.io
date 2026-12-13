@@ -3,26 +3,26 @@
 export const profile = {
   name: "Harpal Sinh Jhala",
   initials: "HJ",
-  title: "AI Driven Analytics & Data Engineer · BI Developer",
+  title: "Microsoft Fabric & Azure Data Engineer · Analytics Engineering",
   jobTitle: "Senior Data Analyst",
   // Hero statement: `lead` renders bright (`leadAccent` in amber), `pipeline` as a lit-up stack chain,
   // `line` muted beneath, then the `deliveredFor` client row.
-  lead: "Data doesn't lie. Most businesses just don't know how to read it.",
-  leadAccent: "I fix that.",
-  pipeline: ["SQL", "Fabric", "Power BI", "Tableau", "AI", "C-suite decisions"],
-  line: "I build the warehouses, data models and dashboards that CFOs and C-suites make decisions on, with AI speeding up every step and me checking every number.",
+  lead: "Every trusted number starts as a messy source table.",
+  leadAccent: "I engineer the path in between.",
+  pipeline: ["Sources", "Pipelines", "Bronze", "Silver", "Gold", "Semantic model", "C-suite decisions"],
+  line: "I build data platforms on Microsoft Fabric and Azure: ingestion pipelines, lakehouses and warehouses, star-schema models and the Power BI that CFOs decide on. AI speeds up every step; I reconcile every number back to source.",
   deliveredFor: ["Qatar Insurance Group", "Bank of America (via Azimuth)", "Adani Green Energy", "Kunvarji Group", "BYJU'S"],
   proof: [
-    { value: "2 days → 2 hrs", label: "Reporting turnaround", context: "Qatar Insurance Group" },
-    { value: "+15%", label: "Brokerage revenue", context: "Kunvarji Group" },
-    { value: "1,000+", label: "Energy plants on one view", context: "Adani Green Energy" },
+    { value: "2 days → 2 hrs", label: "Pipeline automated", context: "Qatar Insurance Group" },
+    { value: "Enterprise DW", label: "Built from scratch", context: "Kunvarji Group" },
+    { value: "1,000+", label: "Plants, one model", context: "Adani Green Energy" },
   ],
-  tags: ["Data Engineering", "Azure", "Python", "BFSI", "Insurance", "MENA"],
+  tags: ["Microsoft Fabric", "Azure", "Data Engineering", "Lakehouse", "SQL", "Python"],
   location: "Ahmedabad, India",
   email: "harpalsinh13@gmail.com",
   linkedin: "https://www.linkedin.com/in/harpal-sinh-jhala/",
   github: "https://github.com/harpalsinhjhala",
-  openTo: "Open to Senior BI, Analytics Engineering and Data Analyst roles.",
+  openTo: "Open to Data Engineer roles on Microsoft Fabric and Azure, and to Analytics Engineering roles where the pipelines, the model and the numbers are mine to own.",
   heroImage: {
     src: "/images/hero",
     alt: "Illustrated portrait of Harpal Sinh Jhala holding a laptop of dashboards and a coffee, in front of SQL and financial charts",
@@ -34,36 +34,36 @@ export const profile = {
 
 // Rows returned by the hero SQL console: what was delivered, to whom, and what it changed.
 export const sqlImpact = {
-  query: "SELECT client, delivered, impact FROM harpal_jhala.deliveries ORDER BY impact DESC;",
+  query: "SELECT client, built, impact FROM onelake.gold.fact_deliveries ORDER BY impact DESC;",
   rows: [
     {
       client: "Qatar Insurance Group",
-      delivered: "14 C-suite Power BI reports, Power BI to PowerPoint automation",
+      built: "Automated Power BI to PowerPoint reporting pipeline, 14 C-suite reports on Azure Data Lake data",
       impact: "2 days → 2 hrs",
     },
     {
       client: "Bank of America",
-      delivered: "SQL validation and reconciliation of mortgage servicing dashboards, via Azimuth",
+      built: "SQL validation and reconciliation of mortgage servicing dashboards, via Azimuth",
       impact: "figures verified",
     },
     {
       client: "Kunvarji Group",
-      delivered: "Enterprise SQL Server warehouse, ETL, inactive account analytics",
+      built: "Enterprise SQL Server warehouse: ETL, stored procedures, views, inactive-account marts",
       impact: "+15% revenue",
     },
     {
       client: "Kunvarji · Real Estate",
-      delivered: "Profitability and client segmentation model",
+      built: "Profitability and client segmentation model",
       impact: "30% NPA revenue found",
     },
     {
       client: "Adani Green Energy",
-      delivered: "5 Power BI reports on cash flow and operational KPIs",
+      built: "Multi-source SQL + Power Query integration into one semantic model, 5 reports",
       impact: "1,000+ energy plants",
     },
     {
       client: "BYJU'S",
-      delivered: "Automated Power BI pipelines, SQL data quality for ERP",
+      built: "Automated reporting pipelines, SQL validation for ERP data quality",
       impact: "manual effort cut",
     },
   ],

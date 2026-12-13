@@ -28,12 +28,12 @@ export const clientImpact: ClientImpact[] = [
     sector: "MENA · Insurance",
     wide: true,
     stats: [
-      { value: 90, suffix: "%+", label: "Reporting turnaround cut", visual: "turnaround" },
+      { value: 90, suffix: "%+", label: "Pipeline turnaround cut", visual: "turnaround" },
       { value: 14, label: "C-suite Power BI reports" },
     ],
     points: [
-      "Reports for the CFO, Senior VP and C-suite: profitability, claims ratio, loss ratio and disease burden.",
-      "Power BI to PowerPoint automation took a 2 day task to under 2 hours.",
+      "Automated the Power BI to PowerPoint reporting pipeline: a 2 day manual task now runs in under 2 hours.",
+      "Reports for the CFO, Senior VP and C-suite on Azure Data Lake data: profitability, claims ratio, loss ratio and disease burden.",
       "Built to UAE data governance and compliance standards.",
     ],
   },
@@ -44,11 +44,12 @@ export const clientImpact: ClientImpact[] = [
     stats: [
       { value: 15, prefix: "+", suffix: "%", label: "Brokerage revenue" },
       { value: 30, suffix: "%", label: "Real estate revenue found in NPAs" },
-      { value: 3, label: "Analyst team led" },
+      { text: "1 warehouse", label: "Behind every business line" },
     ],
     points: [
-      "Architected the master enterprise data warehouse on SQL Server: views, stored procedures, ETL.",
-      "Inactive account analytics that helped relationship managers win back revenue.",
+      "Architected the master enterprise data warehouse on SQL Server: star schemas, views, stored procedures, ETL.",
+      "Inactive account marts that helped relationship managers win back revenue.",
+      "Led a team of 3 analysts through requirements, sprint planning and delivery.",
     ],
   },
   {
@@ -57,8 +58,8 @@ export const clientImpact: ClientImpact[] = [
     sector: "India · Renewable energy",
     stats: [{ value: 1000, suffix: "+", label: "Energy plants on one view" }],
     points: [
-      "5 Power BI reports on real-time cash flow and operational KPIs.",
-      "One semantic model with drill-through, so KPIs match across every report.",
+      "Integrated operational and financial sources with SQL and Power Query into one semantic model.",
+      "5 Power BI reports on real-time cash flow and operational KPIs, with KPIs matching across every report.",
     ],
   },
   {
@@ -67,8 +68,8 @@ export const clientImpact: ClientImpact[] = [
     sector: "US · Mortgage servicing",
     stats: [{ text: "SQL-verified", label: "Dashboard figures" }],
     points: [
-      "SQL validation of mortgage servicing analytics for Azimuth clients, including Bank of America.",
-      "Reconciled source data against dashboard outputs to confirm every reported figure.",
+      "SQL validation logic that tested business rules on mortgage servicing data for Azimuth clients, including Bank of America.",
+      "Reconciled source data against dashboard outputs and traced every mismatch to its cause.",
     ],
   },
   {

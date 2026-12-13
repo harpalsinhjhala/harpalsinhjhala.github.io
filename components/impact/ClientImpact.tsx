@@ -56,7 +56,7 @@ function ClientCard({ c }: { c: Client }) {
 export function ClientImpactSection() {
   return (
     <section id="impact" aria-labelledby="impact-title" className="mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-20">
-      <SectionLabel index="03" label="Impact" title="Measured outcomes, client by client." id="impact-title" />
+      <SectionLabel index="04" label="Impact" title="Measured outcomes, client by client." id="impact-title" />
 
       <p className="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
         <Icon name="lock" className="size-3.5 text-accent-ink" />

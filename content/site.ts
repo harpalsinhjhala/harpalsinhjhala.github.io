@@ -2,14 +2,15 @@
 
 export const site = {
   url: "https://harpalsinhjhala.github.io",
-  title: "Harpal Sinh Jhala | AI Driven Analytics Engineer and BI Developer",
+  title: "Harpal Sinh Jhala | Microsoft Fabric & Azure Data Engineer",
   description:
-    "Harpal Sinh Jhala, AI driven Analytics Engineer and BI Developer. Power BI, SQL and Microsoft Fabric for insurance, brokerage and BFSI teams in MENA and India.",
-  lastUpdated: "2026-10-21",
+    "Harpal Sinh Jhala, Microsoft Fabric and Azure Data Engineer. Lakehouse and warehouse pipelines, star-schema modelling, SQL and Power BI for insurance, mortgage, brokerage and energy teams in MENA, the US and India.",
+  lastUpdated: "2026-12-13",
   cvPath: "/resume.pdf",
 };
 
 export const nav = [
+  { href: "#platform", label: "Fabric" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#impact", label: "Impact" },
