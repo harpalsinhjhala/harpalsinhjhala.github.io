@@ -29,10 +29,10 @@ export const experience: Role[] = [
     focus: "Azure · Insurance · Energy · finance",
     headline: "Reporting pipeline: 2 days → 2 hrs",
     summary: "Data pipelines, integration, reconciliation and executive BI on Azure for MENA insurance, financial services, renewable energy and ports clients.",
-    clients: ["Qatar Insurance Group", "financial services client (via client)", "Adani Green Energy"],
+    clients: ["Qatar Insurance Group", "financial services client", "Adani Green Energy"],
     highlights: [
       { result: "2 days → 2 hrs", detail: "Automated the QIC client reporting pipeline from Power BI to PowerPoint, a 90%+ turnaround cut." },
-      { result: "Client figures reconciled", detail: "SQL validation logic and source-to-dashboard reconciliation for financial services analytics at client clients, including financial services client." },
+      { result: "finance figures reconciled", detail: "SQL validation logic and source-to-dashboard reconciliation for financial services analytics." },
       { result: "1,000+ plants, one model", detail: "Integrated operational and financial sources with SQL and Power Query into one semantic model behind 5 Adani Green Energy reports." },
       { result: "14 C-suite reports", detail: "Power BI on Azure Data Lake data for the CFO, Senior VP and C-suite at QIC, built to UAE data governance standards." },
     ],

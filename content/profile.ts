@@ -11,7 +11,7 @@ export const profile = {
   leadAccent: "I engineer the path in between.",
   pipeline: ["Sources", "Pipelines", "Bronze", "Silver", "Gold", "Semantic model", "C-suite decisions"],
   line: "I build data platforms on Microsoft Fabric and Azure: ingestion pipelines, lakehouses and warehouses, star-schema models and the Power BI that CFOs decide on. AI speeds up every step; I reconcile every number back to source.",
-  deliveredFor: ["Qatar Insurance Group", "financial services client (via client)", "Adani Green Energy", "Kunvarji Group", "BYJU'S"],
+  deliveredFor: ["Qatar Insurance Group", "financial services client", "Adani Green Energy", "Kunvarji Group", "BYJU'S"],
   proof: [
     { value: "2 days → 2 hrs", label: "Pipeline automated", context: "Qatar Insurance Group" },
     { value: "Enterprise DW", label: "Built from scratch", context: "Kunvarji Group" },
@@ -42,8 +42,8 @@ export const sqlImpact = {
       impact: "2 days → 2 hrs",
     },
     {
-      client: "financial services client",
-      built: "SQL validation and reconciliation of financial services dashboards, via client",
+      client: "financial services",
+      built: "SQL validation and reconciliation of financial services dashboards",
       impact: "figures verified",
     },
     {

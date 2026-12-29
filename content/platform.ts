@@ -59,7 +59,7 @@ export const capabilities: Capability[] = [
     title: "Data quality and reconciliation",
     text: "Validation logic and source-to-output reconciliation, because executives act on these numbers.",
     proof: [
-      { what: "financial services figures reconciled from source to dashboard", where: "financial services client via client" },
+      { what: "financial services figures reconciled from source to dashboard", where: "financial services client" },
       { what: "Every headline measure checked against an independent pandas calc", where: "Blinkit Pulse" },
       { what: "ERP integration, transformation and validation in SQL", where: "BYJU'S" },
     ],
