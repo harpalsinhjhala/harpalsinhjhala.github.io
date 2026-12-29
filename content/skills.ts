@@ -33,4 +33,4 @@ export const skills: { table: string; label: string; columns: string[] }[] = [
   },
 ];
 
-export const domains = ["Insurance", "financial services", "Stock Brokerage", "Real Estate", "Banking", "Energy"];
+export const domains = ["Insurance", "Stock Brokerage", "Real Estate", "Banking", "Energy"];

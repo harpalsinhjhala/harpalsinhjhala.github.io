@@ -63,16 +63,6 @@ export const clientImpact: ClientImpact[] = [
     ],
   },
   {
-    client: "financial services client",
-    via: "WhiteBlue Cloud Services",
-    sector: "US · financial services",
-    stats: [{ text: "SQL-verified", label: "Dashboard figures" }],
-    points: [
-      "SQL validation logic that tested business rules on financial services data.",
-      "Reconciled source data against dashboard outputs and traced every mismatch to its cause.",
-    ],
-  },
-  {
     client: "Ports efficiency model",
     via: "WhiteBlue Cloud Services",
     sector: "Infrastructure",

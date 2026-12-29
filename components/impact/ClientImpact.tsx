@@ -64,11 +64,11 @@ export function ClientImpactSection() {
       </p>
 
       <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-6">
-        {clientImpact.map((c, i) => (
+        {clientImpact.map((c) => (
           <Reveal
             as="li"
             key={c.client}
-            className={c.wide ? "md:col-span-2 lg:col-span-3" : i === clientImpact.length - 1 ? "md:col-span-2 lg:col-span-2" : "lg:col-span-2"}
+            className={c.wide ? "md:col-span-2 lg:col-span-3" : "lg:col-span-3"}
           >
             <ClientCard c={c} />
           </Reveal>

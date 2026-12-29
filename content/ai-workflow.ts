@@ -27,5 +27,4 @@ export const aiProof = [
   { label: "AI Sales Analytics", detail: "Fabric lakehouse to D3, built by Claude Code agents I directed", href: "/projects/ai-sales-analytics/" },
   { label: "Blinkit Pulse Analytics", detail: "My model, 44 validated DAX measures; layout by Claude Code", href: "/projects/blinkit-pulse-analytics/" },
   { label: "Car Theft Analytics + AI", detail: "My model and DAX, report built by Claude Code", href: "/projects/car-theft-analytics/" },
-  { label: "financial services", detail: "AI-accelerated SQL, every output validated" },
 ];
